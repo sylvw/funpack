@@ -47,7 +47,7 @@
     "typescript-eslint": "^8.72.1"
   },
   "dependencies": {
-    "archiver": "^7.0.1",
+    "archiver": "^8.0.0",
     "commander": "^9.3.0",
     "esbuild": "^0.28.2",
     "resolve-package-path": "^4.0.3",
